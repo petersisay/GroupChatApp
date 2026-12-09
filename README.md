@@ -18,7 +18,7 @@ This project is a simple Java **socket-based group chat app** that allows multip
 javac GroupChatServer.java
 javac ChatClientGUI.java
 
-2. Start the Server
+2. Start the Server side
 
 java GroupChatServer
 
